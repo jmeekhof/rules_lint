@@ -1,5 +1,24 @@
 "This file is automatically updated by mirror_ruff.sh"
 RUFF_VERSIONS = {
+    "0.17.7": {
+        "aarch64-apple-darwin": "85eeaf4bebec0a151e030f923096612a2a4eb6b55c676a8842f407ad2fac5ccf",
+        "aarch64-pc-windows-msvc": "291b2b6f17d5e539e105bf617e9aa19a232b4df2eed7e0d9365a67a02bf3864f",
+        "aarch64-unknown-linux-gnu": "e89128ab7eee13d3d641b40098146ad7d4171f70bbb11a358838dc019a9dede3",
+        "aarch64-unknown-linux-musl": "884bfa9e9b31a667ae92354a9ed8726db026202dd7e4acc8796c705c288793e9",
+        "arm-unknown-linux-musleabihf": "73257ec50c3570ecf577cf0eafe313b7f0965b8532878d8ba5547eb9d4f1d94b",
+        "armv7-unknown-linux-gnueabihf": "36b826c03f5259102a563a7108da1828700ae16f171842b509957e05e61ea5c0",
+        "armv7-unknown-linux-musleabihf": "1b90a762a7496f23bf65a9cff4a6dfa19676d16f6457bb2c97502f0239a68050",
+        "i686-pc-windows-msvc": "add4bd4a09b16f0af82c7376283061255569d9965931c1451151a81efc001246",
+        "i686-unknown-linux-gnu": "20d10a2b9b2050cf8d45188750cf29e61a9858e60e19d287e65aa28916b4138c",
+        "i686-unknown-linux-musl": "ee22a7f18ac6137c1ef381c063ffc4610061e5fd8694338bcefd92398c76f7a7",
+        "powerpc64le-unknown-linux-gnu": "1b73bcb0baeafddc4720c1c93515a60d7a1aa057f31e8d51257bb562baf8e459",
+        "riscv64gc-unknown-linux-gnu": "71265f602b156e0e6af96c9c05b50c73e73ac0dbf7fccf8ae94dd0d9cbf7febc",
+        "s390x-unknown-linux-gnu": "9e8ff1801689c378ca1aee8a4db5ef1814b4457663fb2863fafc1db2d1835978",
+        "x86_64-apple-darwin": "bc02f80afc48d0ff3d07c1eab066901f5119283eda815a315ac0c6cfbfb604a3",
+        "x86_64-pc-windows-msvc": "e19951c2aaa3df1a94259d2f56e02e3e7eeffa4d275c094b559d1adf9dd0d7a1",
+        "x86_64-unknown-linux-gnu": "1dedddb9cf7cf14b1e15192a5b8fc916a0fcab9517ada3a1a861f9cbcdd3a3cf",
+        "x86_64-unknown-linux-musl": "f1be1196d663ca7cb4809fdb9fa1739987e6b4bde5a34b3b699d489199cdc212",
+    },
     "0.12.4": {
         "aarch64-apple-darwin": "be7dc64e69a31b1bb9e875274778c1b65c9470ff18214232aa35fc843e5a6826",
         "aarch64-pc-windows-msvc": "859739ae8f64f39512f637ecc56ca12adfdc0d45f79f2ce1ba53d5111d92e753",
